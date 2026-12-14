@@ -1,4 +1,4 @@
-# comfyui-audiocrypt · 接线图册
+# AudioCrypt · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -15,15 +15,7 @@
 
 工作流标识 `AudioDecryptBatch`　·　菜单 `AudioCrypt`
 
-```mermaid
-flowchart LR
-    N["Audio Decrypt (Batch)"]
-    A["directory · STRING<br/>key · STRING"] -->|必填| N
-    N -->|输出| Z["audios · AUDIO<br/>audio_paths · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Audio Decrypt (Batch) · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -38,15 +30,7 @@ flowchart LR
 
 工作流标识 `AudioDecryptFromFile`　·　菜单 `AudioCrypt`
 
-```mermaid
-flowchart LR
-    N["Audio Decrypt (File)"]
-    A["encrypted_file · COMBO<br/>key · STRING"] -->|必填| N
-    N -->|输出| Z["audio · AUDIO<br/>audio_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Audio Decrypt (File) · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -61,15 +45,7 @@ flowchart LR
 
 工作流标识 `AudioDecryptFromPath`　·　菜单 `AudioCrypt`
 
-```mermaid
-flowchart LR
-    N["Audio Decrypt (Path/URL)"]
-    A["url_or_path · STRING<br/>key · STRING"] -->|必填| N
-    N -->|输出| Z["audio · AUDIO<br/>audio_path · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Audio Decrypt (Path/URL) · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,17 +60,7 @@ flowchart LR
 
 工作流标识 `AudioEncrypt`　·　菜单 `AudioCrypt`
 
-```mermaid
-flowchart LR
-    N["Audio Encrypt"]
-    A["audio · AUDIO<br/>encrypt · BOOLEAN<br/>key · STRING<br/>format · COMBO"] -->|必填| N
-    B["algorithm · COMBO<br/>bitrate · COMBO<br/>filename_prefix · STRING<br/>subfolder · STRING"] -->|可选| N
-    N -->|输出| Z["file_paths · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Audio Encrypt · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
